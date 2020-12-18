@@ -3,6 +3,8 @@ Welcome to the TVHeadend-For-RPI-and-HDStar-Sat-Receiver-DVB-S2 wiki!
 # Background
 I had a version or Librelec 8.x running on Rasberry Pi 3 with Crazy Cats drivers and the HD Star Satellite USB receiver for FreeSat and a Gianatech DVB-T2 USB for Freeview HD. This was fine providing a reliable SAT/Terrestrial mix of free to air UK channels. All worked fine.
 
+The Giantech DVB-T2 has been reliable and produces great quality video as does the HD Star. Both are low-cost units, £20 and £35 respectively in 2018. Used with RP3 and Librelec 
+
 ## LibreElec
 The updates to LibreElec started to break the setup I had not an issue as I just kept the old version and did not upgrade. 9.x worked fine as a client so I kept the server (TVHeadend) on the old 8.x with Crazy cat drivers no changes. Again all fine.
 
