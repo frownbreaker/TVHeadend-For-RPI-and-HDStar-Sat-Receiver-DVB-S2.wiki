@@ -28,9 +28,17 @@ There were several issues that conspired to surface this odd behaviour
 1. This surfaced a previously submarined bug in TVHeadend related to threading in EPG processing.
 1. The result was the server instability on a system with no hardware or software changes.
 
-# Remediation
+# Remediation Road Blocks
 
 1. LibreElec Kernel is outdated does not support the HDStar unit. This is due to contributors making breaking changes to the code base. _So upgrading to the latest LibreElec was not an option as the defects remain._
-1. The version of TVHeadend in LibreElec is also old and buggy (thred issue on EPG on Astra).  _So upgrading to the latest LibreElec was not an option as the defects remain._
+1. The version of TVHeadend in LibreElec is also old and buggy (thread issues on EPG).  _So upgrading to the latest LibreElec was not an option as the defects remain._
+
+# Geting things working
+
+1. Stock Arch Linux with Chris Lee's Update
+1. Updated TV Headend
+1. Dedicated RP3
+
+
 
 
